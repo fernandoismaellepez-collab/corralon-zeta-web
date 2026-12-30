@@ -44,10 +44,12 @@
       font-family: 'Oswald', sans-serif;
       letter-spacing: 0.02em;
     }
+    /* Patrón sutil industrial en el hero */
     .hero-grid {
       background-image: radial-gradient(rgba(255, 107, 0, 0.14) 1px, transparent 1px);
       background-size: 24px 24px;
     }
+    /* Scrollbar personalizada */
     ::-webkit-scrollbar {
       width: 8px;
     }
@@ -68,9 +70,11 @@
   <header class="sticky top-0 z-50 bg-zeta-black/95 backdrop-blur-md border-b border-zeta-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20">
+        <!-- Logo Corralón Zeta -->
         <a href="#inicio" class="flex items-center gap-3 group">
           <div class="flex flex-col">
             <div class="flex items-center gap-1.5">
+              <!-- Techo estilizado naranja igual al branding -->
               <svg class="w-8 h-7 text-zeta-orange shrink-0 transition-transform group-hover:scale-105" viewBox="0 0 64 48" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M6 26L32 8L58 26" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
                 <path d="M14 38H50" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>
@@ -84,6 +88,7 @@
             </span>
           </div>
         </a>
+        <!-- Navegación Desktop -->
         <nav class="hidden xl:flex items-center gap-6 text-sm font-semibold text-neutral-300">
           <a href="#combos" class="hover:text-zeta-orange transition-colors">Combos</a>
           <a href="#ferreteria-plomeria" class="hover:text-zeta-orange transition-colors">Ferretería y Plomería</a>
@@ -92,6 +97,7 @@
           <a href="#cotizador" class="hover:text-zeta-orange transition-colors">Cotizador</a>
           <a href="#entregas" class="hover:text-zeta-orange transition-colors">Ubicación</a>
         </nav>
+        <!-- CTA WhatsApp Header + Botón menú móvil -->
         <div class="flex items-center gap-3">
           <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20quiero%20hacer%20una%20consulta%20por%20materiales%20o%20servicios."
              target="_blank"
@@ -109,6 +115,7 @@
         </div>
       </div>
     </div>
+    <!-- Menú Móvil Desplegable -->
     <div id="mobile-menu" class="hidden xl:hidden bg-zeta-dark border-b border-zeta-border px-4 pt-2 pb-5 space-y-2">
       <a href="#combos" class="block py-2.5 px-3 rounded-lg text-base font-semibold text-neutral-200 hover:bg-zeta-card hover:text-zeta-orange">Combos de Obra</a>
       <a href="#ferreteria-plomeria" class="block py-2.5 px-3 rounded-lg text-base font-semibold text-neutral-200 hover:bg-zeta-card hover:text-zeta-orange">Ferretería y Plomería</a>
@@ -121,20 +128,23 @@
 
   <!-- ==================== HERO SECTION ==================== -->
   <section id="inicio" class="relative overflow-hidden hero-grid border-b border-zeta-border">
+    <!-- Resplandor naranja sutil -->
     <div class="absolute -top-24 -right-24 w-96 h-96 bg-zeta-orange/15 rounded-full blur-3xl pointer-events-none"></div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24 relative">
       <div class="grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Columna izquierda: Mensaje principal -->
         <div class="lg:col-span-7 space-y-6">
           <div class="inline-flex items-center gap-2 bg-zeta-card border border-zeta-orange/40 text-zeta-orange text-xs sm:text-sm font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
             <i class="fa-solid fa-location-dot"></i>
             <span>Av. Perón 4275 · Presidente Derqui, Pilar</span>
           </div>
           <h1 class="font-display text-4xl sm:text-6xl lg:text-7xl font-bold uppercase leading-[1.03] text-white">
-            MATERIALES Y SOLUCIONES PARA TU OBRA, <span class="text-zeta-orange">SIEMPRE CERCA</span>
+            MATERIALES PARA TU OBRA, <span class="text-zeta-orange">SIEMPRE CERCA</span>
           </h1>
           <p class="text-base sm:text-lg text-neutral-300 max-w-2xl leading-relaxed">
-            Stock permanente en obra gruesa, plomería, terminaciones y ferretería, más <strong class="text-white">servicios especializados de electricidad, plomería y albañilería</strong>. Precios promocionales para <strong class="text-white">entrega inmediata (miércoles, viernes y sábados)</strong> o <strong class="text-zeta-orange">Plan de Acopio con 30 días sin cargo</strong>.
+            Stock permanente en obra gruesa, plomería, terminaciones y ferretería, más <strong class="text-white">servicios especializados de electricidad, plomería y albañilería</strong>. Precios promocionales para <strong class="text-white">entrega inmediata (miércoles, viernes y sábados)</strong> o <strong class="text-zeta-orange">Plan de Acopio con 30 días de resguardo sin cargo</strong>.
           </p>
+          <!-- Botones de acción principales -->
           <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
             <a href="#combos"
                class="inline-flex items-center justify-center gap-2.5 bg-zeta-orange hover:bg-zeta-orangeHover text-white font-display uppercase text-lg tracking-wide px-7 py-4 rounded-xl shadow-lg shadow-orange-950/40 transition-all">
@@ -147,6 +157,7 @@
               <span>Servicios Especializados</span>
             </a>
           </div>
+          <!-- Badges de confianza -->
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4">
             <div class="flex items-center gap-3 bg-zeta-dark/90 border border-zeta-border p-3.5 rounded-xl">
               <div class="w-10 h-10 rounded-lg bg-zeta-orange/15 text-zeta-orange flex items-center justify-center shrink-0">
@@ -177,16 +188,17 @@
             </div>
           </div>
         </div>
+        <!-- Columna derecha: Tarjeta destacada de campaña / acceso rápido -->
         <div class="lg:col-span-5">
           <div class="bg-zeta-dark border-2 border-zeta-orange/70 rounded-2xl p-6 sm:p-7 shadow-2xl relative">
             <div class="inline-block bg-zeta-orange text-white font-display uppercase text-xs tracking-wider px-3 py-1 rounded-md mb-4">
               Destacados de Temporada
             </div>
             <h2 class="font-display text-2xl sm:text-3xl uppercase text-white mb-2">
-              Materiales + Mano de Obra Especializada
+              Arreglos para las Fiestas o Acopio para tu Obra
             </h2>
             <p class="text-sm text-neutral-300 mb-5">
-              Comprá tus materiales o coordiná directamente con nuestro equipo de técnicos para resolver tu obra de punta a punta.
+              Elegí entre nuestros combos armados, ferretería/plomería o coordiná mano de obra especializada para tu proyecto.
             </p>
             <div class="space-y-3 mb-6">
               <div class="flex items-center justify-between bg-zeta-card border border-zeta-border p-3.5 rounded-xl">
@@ -204,7 +216,7 @@
                   <i class="fa-solid fa-faucet-drip text-zeta-orange text-lg"></i>
                   <div>
                     <p class="text-sm font-bold text-white">Plomería y Ferretería Express</p>
-                    <p class="text-xs text-neutral-400">Termofusión, PVC, herramientas y discos</p>
+                    <p class="text-xs text-neutral-400">Termofusión, PVC, herramientas y nuevos ingresos</p>
                   </div>
                 </div>
                 <a href="#ferreteria-plomeria" class="text-xs font-bold text-zeta-orange hover:underline">Ver catálogo →</a>
@@ -220,12 +232,12 @@
                 <a href="#combos" class="text-xs font-bold text-zeta-orange hover:underline">Ver detalle →</a>
               </div>
             </div>
-            <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20quisiera%20consultar%20precios%20de%20materiales%20o%20servicios%20especializados."
+            <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20quisiera%20consultar%20precios%20de%20contado%20o%20armar%20un%20Plan%20de%20Acopio."
                target="_blank"
                rel="noopener noreferrer"
                class="w-full inline-flex items-center justify-center gap-2 bg-white hover:bg-neutral-200 text-zeta-black font-display uppercase text-base tracking-wide py-3.5 px-5 rounded-xl transition-colors">
               <i class="fa-brands fa-whatsapp text-emerald-600 text-xl"></i>
-              <span>Consultar por WhatsApp</span>
+              <span>Consultar Precios por WhatsApp</span>
             </a>
           </div>
         </div>
@@ -236,6 +248,7 @@
   <!-- ==================== CATÁLOGO DE COMBOS ==================== -->
   <section id="combos" class="py-16 sm:py-20 bg-zeta-black border-b border-zeta-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Encabezado y Tabs de Filtro -->
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
         <div>
           <span class="text-zeta-orange font-bold text-xs uppercase tracking-widest">Soluciones Listas para Obra</span>
@@ -246,6 +259,7 @@
             Valores promocionales en efectivo o transferencia aplican para <strong class="text-neutral-200">entrega inmediata (miércoles, viernes y sábados)</strong>. Para acopiar a futuro, consultá <strong class="text-zeta-orange">Lista Acopio</strong>.
           </p>
         </div>
+        <!-- Filtros Interactivos -->
         <div class="inline-flex flex-wrap gap-2 bg-zeta-dark p-1.5 rounded-xl border border-zeta-border self-start md:self-auto" role="tablist">
           <button data-filter="all"
                   class="filter-btn active px-4 py-2 rounded-lg text-xs sm:text-sm font-bold uppercase tracking-wide bg-zeta-orange text-white transition-all">
@@ -261,6 +275,7 @@
           </button>
         </div>
       </div>
+      <!-- Grilla de Tarjetas de Combos -->
       <div id="combos-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
     </div>
   </section>
@@ -320,18 +335,6 @@
             </button>
           </div>
         </div>
-      </div>
-
-      <!-- Aviso de nuevos ingresos + revisión de código FER-712 -->
-      <div class="mb-5 bg-zeta-black/90 border border-amber-500/40 rounded-xl px-4 py-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs">
-        <div class="flex items-center gap-2.5 text-neutral-200">
-          <i class="fa-solid fa-sparkles text-zeta-orange"></i>
-          <span>Se sumaron <strong class="text-white">32 nuevos ingresos</strong> (cintas, entonadores con <strong class="text-zeta-orange">Moneda Zeta</strong>, mechas, candados y sanitarios) sin precios publicados.</span>
-        </div>
-        <span class="inline-flex items-center gap-1.5 text-amber-300 font-semibold shrink-0">
-          <i class="fa-solid fa-triangle-exclamation"></i>
-          Código FER-712 duplicado: validar en mostrador
-        </span>
       </div>
 
       <!-- Barra de Pedido Rápido del Módulo -->
@@ -512,7 +515,7 @@
               PLAN DE ACOPIO <span class="text-zeta-orange">ZETA</span>
             </h2>
             <p class="text-neutral-300 text-base sm:text-lg leading-relaxed">
-              ¿Cobraste el aguinaldo o planificás tu obra por etapas? Congelá tus materiales con nuestra <strong class="text-white">Lista Acopio</strong>, disfrutá de <strong class="text-zeta-orange">30 días de resguardo sin cargo</strong> y retiralos cuando los necesites.
+              ¿Planificás tu obra por etapas y querés proteger el valor de tus materiales? Congelá tu presupuesto con nuestra <strong class="text-white">Lista Acopio</strong>, disfrutá de <strong class="text-zeta-orange">30 días de resguardo sin cargo</strong> y retirarlos cuando los necesites.
             </p>
             <div class="grid sm:grid-cols-3 gap-4 pt-2">
               <div class="bg-zeta-black/80 border border-zeta-border p-4 rounded-2xl">
@@ -563,7 +566,9 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-zeta-orange font-bold text-xs uppercase tracking-widest">Sin vueltas ni demoras</span>
-        <h2 class="font-display text-3xl sm:text-5xl uppercase text-white mt-1">Cotizador Rápido de Materiales</h2>
+        <h2 class="font-display text-3xl sm:text-5xl uppercase text-white mt-1">
+          Cotizador Rápido de Materiales
+        </h2>
         <p class="text-neutral-400 text-sm sm:text-base mt-2">
           Marcá los rubros o cantidades que necesitás, elegí si es para entrega, retiro o acopio, y enviá tu lista armada directo a nuestro WhatsApp.
         </p>
@@ -578,12 +583,22 @@
           </div>
           <div class="relative">
             <i class="fa-solid fa-magnifying-glass text-neutral-400 absolute left-3.5 top-1/2 -translate-y-1/2 text-sm"></i>
-            <input type="text" id="material-search" placeholder="Buscar rápido (ej: cemento, látex, cable, caño PVC, pala...)" class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl pl-10 pr-9 py-2.5 text-sm text-white placeholder-neutral-500" />
-            <button type="button" id="clear-search-btn" aria-label="Borrar búsqueda" class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-neutral-400 hover:text-white text-xs"><i class="fa-solid fa-xmark"></i></button>
+            <input type="text"
+                   id="material-search"
+                   placeholder="Buscar rápido (ej: cemento, látex, cable, caño PVC, pala...)"
+                   class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl pl-10 pr-9 py-2.5 text-sm text-white placeholder-neutral-500" />
+            <button type="button"
+                    id="clear-search-btn"
+                    aria-label="Borrar búsqueda"
+                    class="hidden absolute right-3 top-1/2 -translate-y-1/2 text-neutral-400 hover:text-white text-xs">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
           </div>
           <div id="category-tabs" class="flex gap-2 overflow-x-auto pb-1 no-scrollbar" role="tablist"></div>
           <div id="active-pills-wrapper" class="hidden bg-zeta-black/90 border border-zeta-orange/40 rounded-xl p-3">
-            <p class="text-[11px] font-bold uppercase tracking-wider text-zeta-orange mb-2"><i class="fa-solid fa-check-double mr-1"></i>Seleccionados en tu lista:</p>
+            <p class="text-[11px] font-bold uppercase tracking-wider text-zeta-orange mb-2">
+              <i class="fa-solid fa-check-double mr-1"></i>Seleccionados en tu lista:
+            </p>
             <div id="active-pills" class="flex flex-wrap gap-1.5"></div>
           </div>
           <div id="materials-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
@@ -592,7 +607,10 @@
               <span><i class="fa-solid fa-pen-to-square text-zeta-orange mr-1.5"></i>Sumar otros materiales / Lista libre</span>
               <span class="text-[10px] font-normal text-neutral-400 normal-case">Ideal listas largas o medidas puntuales</span>
             </label>
-            <textarea id="extra-notes" rows="3" placeholder="Escribí acá todo lo que no veas arriba: ej. 3 codos PVC 110, 2 rollos cable 2.5mm, 1 llana dentada, 4 bolsas de pegamento..." class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl p-3 text-sm text-white placeholder-neutral-500"></textarea>
+            <textarea id="extra-notes"
+                      rows="3"
+                      placeholder="Escribí acá todo lo que no veas arriba: ej. 3 codos PVC 110, 2 rollos cable 2.5mm, 1 llana dentada, 4 bolsas de pegamento..."
+                      class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl p-3 text-sm text-white placeholder-neutral-500"></textarea>
           </div>
         </div>
         <div class="lg:col-span-5 bg-zeta-dark border border-zeta-border rounded-2xl p-6 sm:p-7 space-y-5">
@@ -602,15 +620,24 @@
             <div class="grid grid-cols-1 gap-2.5">
               <label class="flex items-center gap-3 bg-zeta-card border border-zeta-border has-[:checked]:border-zeta-orange p-3 rounded-xl cursor-pointer">
                 <input type="radio" name="modality" value="Entrega inmediata (Miércoles / Viernes / Sábados - Precio Promocional)" checked class="accent-orange-500 w-4 h-4" />
-                <div><span class="block text-sm font-bold text-white">Entrega inmediata a domicilio</span><span class="block text-xs text-neutral-400">Precio promocional · Repartos miércoles, viernes y sábados</span></div>
+                <div>
+                  <span class="block text-sm font-bold text-white">Entrega inmediata a domicilio</span>
+                  <span class="block text-xs text-neutral-400">Precio promocional · Repartos miércoles, viernes y sábados</span>
+                </div>
               </label>
               <label class="flex items-center gap-3 bg-zeta-card border border-zeta-border has-[:checked]:border-zeta-orange p-3 rounded-xl cursor-pointer">
                 <input type="radio" name="modality" value="Retiro en Corralón (Av. Perón 4275 - Precio Promocional)" class="accent-orange-500 w-4 h-4" />
-                <div><span class="block text-sm font-bold text-white">Retiro inmediato en Corralón</span><span class="block text-xs text-neutral-400">Av. Perón 4275 - Presidente Derqui</span></div>
+                <div>
+                  <span class="block text-sm font-bold text-white">Retiro inmediato en Corralón</span>
+                  <span class="block text-xs text-neutral-400">Av. Perón 4275 - Presidente Derqui</span>
+                </div>
               </label>
               <label class="flex items-center gap-3 bg-zeta-card border border-zeta-border has-[:checked]:border-zeta-orange p-3 rounded-xl cursor-pointer">
                 <input type="radio" name="modality" value="Plan de Acopio (Lista Acopio - 30 días sin cargo, luego cargo mensual por resguardo)" class="accent-orange-500 w-4 h-4" />
-                <div><span class="block text-sm font-bold text-white">Plan de Acopio (30 días sin cargo)</span><span class="block text-xs text-neutral-400">Lista Acopio · Con cargo mensual por resguardo pasado el plazo</span></div>
+                <div>
+                  <span class="block text-sm font-bold text-white">Plan de Acopio (30 días sin cargo)</span>
+                  <span class="block text-xs text-neutral-400">Lista Acopio · Con cargo mensual por resguardo pasado el plazo</span>
+                </div>
               </label>
             </div>
           </div>
@@ -625,7 +652,10 @@
             </div>
             <div>
               <label for="client-zone" class="block text-xs font-bold uppercase tracking-wider text-neutral-400 mb-1.5">Barrio / Zona</label>
-              <input type="text" id="client-zone" placeholder="Ej: Derqui Centro, Monterrey, Toro..." class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl px-3 py-2.5 text-sm text-white placeholder-neutral-500" />
+              <input type="text"
+                     id="client-zone"
+                     placeholder="Ej: Derqui Centro, Monterrey, Toro..."
+                     class="w-full bg-zeta-card border border-zeta-border focus:border-zeta-orange focus:outline-none rounded-xl px-3 py-2.5 text-sm text-white placeholder-neutral-500" />
             </div>
           </div>
           <div class="bg-zeta-black border border-zeta-border rounded-xl p-3.5">
@@ -636,11 +666,18 @@
             <pre id="message-preview" class="text-xs text-neutral-300 whitespace-pre-wrap font-sans leading-relaxed max-h-36 overflow-y-auto"></pre>
           </div>
           <div class="flex flex-col sm:flex-row gap-2.5">
-            <button type="button" id="send-whatsapp-btn" class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-display uppercase text-base tracking-wide py-3.5 px-5 rounded-xl shadow-lg transition-all">
-              <i class="fa-brands fa-whatsapp text-xl"></i><span>Enviar Pedido a WhatsApp</span>
+            <button type="button"
+                    id="send-whatsapp-btn"
+                    class="flex-1 inline-flex items-center justify-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-display uppercase text-base tracking-wide py-3.5 px-5 rounded-xl shadow-lg transition-all">
+              <i class="fa-brands fa-whatsapp text-xl"></i>
+              <span>Enviar Pedido a WhatsApp</span>
             </button>
-            <button type="button" id="copy-quote-btn" title="Copiar texto del pedido" class="inline-flex items-center justify-center gap-2 bg-zeta-card hover:bg-neutral-800 border border-zeta-border text-neutral-200 font-semibold text-xs py-3.5 px-4 rounded-xl transition-colors">
-              <i class="fa-regular fa-copy"></i><span>Copiar</span>
+            <button type="button"
+                    id="copy-quote-btn"
+                    title="Copiar texto del pedido"
+                    class="inline-flex items-center justify-center gap-2 bg-zeta-card hover:bg-neutral-800 border border-zeta-border text-neutral-200 font-semibold text-xs py-3.5 px-4 rounded-xl transition-colors">
+              <i class="fa-regular fa-copy"></i>
+              <span>Copiar</span>
             </button>
           </div>
         </div>
@@ -655,38 +692,84 @@
         <div class="lg:col-span-6 bg-zeta-card border border-zeta-border rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
           <div>
             <span class="text-zeta-orange font-bold text-xs uppercase tracking-widest">Logística Organizada</span>
-            <h2 class="font-display text-3xl uppercase text-white mt-1 mb-3">Días Fijos de Reparto</h2>
-            <p class="text-sm text-neutral-300 mb-6">Para que tu obra nunca quede parada esperando el camión, organizamos nuestras salidas en días fijos en Presidente Derqui y zona de influencia:</p>
+            <h2 class="font-display text-3xl uppercase text-white mt-1 mb-3">
+              Días Fijos de Reparto
+            </h2>
+            <p class="text-sm text-neutral-300 mb-6">
+              Para que tu obra nunca quede parada esperando el camión, organizamos nuestras salidas en días fijos en Presidente Derqui y zona de influencia:
+            </p>
             <div class="grid grid-cols-3 gap-3 mb-6">
-              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center"><i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i><p class="font-display uppercase text-lg sm:text-xl text-white">Miércoles</p><p class="text-[11px] text-neutral-400">Reparto programado</p></div>
-              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center"><i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i><p class="font-display uppercase text-lg sm:text-xl text-white">Viernes</p><p class="text-[11px] text-neutral-400">Reparto programado</p></div>
-              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center"><i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i><p class="font-display uppercase text-lg sm:text-xl text-white">Sábados</p><p class="text-[11px] text-neutral-400">Reparto programado</p></div>
+              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center">
+                <i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i>
+                <p class="font-display uppercase text-lg sm:text-xl text-white">Miércoles</p>
+                <p class="text-[11px] text-neutral-400">Reparto programado</p>
+              </div>
+              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center">
+                <i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i>
+                <p class="font-display uppercase text-lg sm:text-xl text-white">Viernes</p>
+                <p class="text-[11px] text-neutral-400">Reparto programado</p>
+              </div>
+              <div class="bg-zeta-black border border-zeta-orange/50 rounded-xl p-4 text-center">
+                <i class="fa-solid fa-truck text-zeta-orange text-xl mb-2"></i>
+                <p class="font-display uppercase text-lg sm:text-xl text-white">Sábados</p>
+                <p class="text-[11px] text-neutral-400">Reparto programado</p>
+              </div>
             </div>
           </div>
           <div class="bg-zeta-black/90 border border-zeta-border rounded-xl p-4 flex items-center gap-3.5">
             <i class="fa-solid fa-circle-info text-zeta-orange text-xl shrink-0"></i>
-            <p class="text-xs text-neutral-300 leading-relaxed"><strong class="text-white">Tip de obra:</strong> Reservá tu cupo de flete con anticipación por WhatsApp para asegurar la bajada de materiales en el turno que te quede más cómodo.</p>
+            <p class="text-xs text-neutral-300 leading-relaxed">
+              <strong class="text-white">Tip de obra:</strong> Reservá tu cupo de flete con anticipación por WhatsApp para asegurar la bajada de materiales en el turno que te quede más cómodo.
+            </p>
           </div>
         </div>
         <div class="lg:col-span-6 bg-zeta-card border border-zeta-border rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
           <div>
             <span class="text-zeta-orange font-bold text-xs uppercase tracking-widest">Mostrador y Depósito</span>
-            <h2 class="font-display text-3xl uppercase text-white mt-1 mb-3">Dónde Estamos</h2>
-            <p class="text-sm text-neutral-300 mb-6">Pasá por nuestro local o escribinos directamente para cotizar en efectivo, transferencia o armar tu acopio.</p>
+            <h2 class="font-display text-3xl uppercase text-white mt-1 mb-3">
+              Dónde Estamos
+            </h2>
+            <p class="text-sm text-neutral-300 mb-6">
+              Pasá por nuestro local o escribinos directamente para cotizar en efectivo, transferencia o armar tu acopio.
+            </p>
             <div class="space-y-4 mb-6">
               <div class="flex items-start gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-zeta-orange/15 text-zeta-orange flex items-center justify-center shrink-0 mt-0.5"><i class="fa-solid fa-location-dot text-lg"></i></div>
-                <div><p class="text-xs text-neutral-400 uppercase font-bold">Dirección</p><p class="text-base font-bold text-white">Av. Perón 4275, Presidente Derqui</p><p class="text-xs text-neutral-400">Partido de Pilar, Provincia de Buenos Aires</p></div>
+                <div class="w-10 h-10 rounded-xl bg-zeta-orange/15 text-zeta-orange flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-solid fa-location-dot text-lg"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-neutral-400 uppercase font-bold">Dirección</p>
+                  <p class="text-base font-bold text-white">Av. Perón 4275, Presidente Derqui</p>
+                  <p class="text-xs text-neutral-400">Partido de Pilar, Provincia de Buenos Aires</p>
+                </div>
               </div>
               <div class="flex items-start gap-3.5">
-                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5"><i class="fa-brands fa-whatsapp text-xl"></i></div>
-                <div><p class="text-xs text-neutral-400 uppercase font-bold">WhatsApp Ventas y Pedidos</p><p class="text-base font-bold text-white">11 6830-4581</p><p class="text-xs text-neutral-400">Efectivo / Transferencia / Plan de Acopio</p></div>
+                <div class="w-10 h-10 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center shrink-0 mt-0.5">
+                  <i class="fa-brands fa-whatsapp text-xl"></i>
+                </div>
+                <div>
+                  <p class="text-xs text-neutral-400 uppercase font-bold">WhatsApp Ventas y Pedidos</p>
+                  <p class="text-base font-bold text-white">11 6830-4581</p>
+                  <p class="text-xs text-neutral-400">Efectivo / Transferencia / Plan de Acopio</p>
+                </div>
               </div>
             </div>
           </div>
           <div class="flex flex-col sm:flex-row gap-3">
-            <a href="https://maps.google.com/?q=Av.+Presidente+Juan+Domingo+Peron+4275,+Presidente+Derqui,+Buenos+Aires" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-zeta-black hover:bg-neutral-900 border border-zeta-border hover:border-zeta-orange text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors"><i class="fa-solid fa-map-location-dot text-zeta-orange"></i><span>Abrir en Google Maps</span></a>
-            <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20les%20escribo%20desde%20la%20web." target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-2 bg-zeta-orange hover:bg-zeta-orangeHover text-white font-bold text-sm py-3.5 px-4 rounded-xl transition-colors"><i class="fa-brands fa-whatsapp text-lg"></i><span>Escribir Ahora</span></a>
+            <a href="https://maps.google.com/?q=Av.+Presidente+Juan+Domingo+Peron+4275,+Presidente+Derqui,+Buenos+Aires"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="flex-1 inline-flex items-center justify-center gap-2 bg-zeta-black hover:bg-neutral-900 border border-zeta-border hover:border-zeta-orange text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors">
+              <i class="fa-solid fa-map-location-dot text-zeta-orange"></i>
+              <span>Abrir en Google Maps</span>
+            </a>
+            <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20les%20escribo%20desde%20la%20web."
+               target="_blank"
+               rel="noopener noreferrer"
+               class="flex-1 inline-flex items-center justify-center gap-2 bg-zeta-orange hover:bg-zeta-orangeHover text-white font-bold text-sm py-3.5 px-4 rounded-xl transition-colors">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+              <span>Escribir Ahora</span>
+            </a>
           </div>
         </div>
       </div>
@@ -697,18 +780,30 @@
   <footer class="bg-zeta-black border-t border-zeta-border py-10">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
       <div>
-        <p class="font-display text-xl uppercase text-white">CORRALÓN <span class="text-zeta-orange">ZETA</span></p>
-        <p class="text-xs text-neutral-400 mt-0.5">Materiales y servicios especializados · Av. Perón 4275, Presidente Derqui, Pilar · Tel/WA: 11 6830-4581</p>
+        <p class="font-display text-xl uppercase text-white">
+          CORRALÓN <span class="text-zeta-orange">ZETA</span>
+        </p>
+        <p class="text-xs text-neutral-400 mt-0.5">
+          Materiales y servicios especializados · Av. Perón 4275, Presidente Derqui, Pilar · Tel/WA: 11 6830-4581
+        </p>
       </div>
-      <p class="text-xs text-neutral-500">© 2026 Corralón Zeta. Todos los derechos reservados.</p>
+      <p class="text-xs text-neutral-500">
+        © 2026 Corralón Zeta. Todos los derechos reservados.
+      </p>
     </div>
   </footer>
 
   <!-- ==================== BOTÓN FLOTANTE WHATSAPP ==================== -->
-  <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20necesito%20consultar%20por%20materiales%20o%20servicios." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-black/80 transition-transform hover:scale-105">
-    <i class="fa-brands fa-whatsapp text-2xl"></i><span class="hidden sm:inline text-sm">Cotizá por WhatsApp</span>
+  <a href="https://wa.me/5491168304581?text=Hola%20Corral%C3%B3n%20Zeta%2C%20necesito%20consultar%20por%20materiales%20o%20servicios."
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Contactar por WhatsApp"
+     class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-black/80 transition-transform hover:scale-105">
+    <i class="fa-brands fa-whatsapp text-2xl"></i>
+    <span class="hidden sm:inline text-sm">Cotizá por WhatsApp</span>
   </a>
 
+  <!-- Toast de notificación (reemplaza alert) -->
   <div id="toast" class="fixed bottom-20 left-1/2 -translate-x-1/2 z-50 hidden bg-zeta-card border border-zeta-orange text-white text-sm font-medium px-5 py-3 rounded-xl shadow-2xl">
     Mensaje copiado al portapapeles
   </div>
@@ -718,12 +813,115 @@
     const WHATSAPP_NUMBER = '5491168304581';
 
     const COMBOS = [
-      { id: 'parrilla', category: 'fin-de-ano', categoryLabel: 'Fin de Año y Terminaciones', badge: 'ENTREGA VIERNES O SÁBADOS', badgeColor: 'bg-zeta-orange text-white', icon: 'fa-fire-burner', title: 'COMBO PARRILLA COMPLETA', subtitle: 'Llegá con el asador listo para las fiestas', items: ['280 Ladrillos comunes', '3 Bolsas de Cemento Loma Negra (25 kg)', '2 Bolsas de Cal Hidráulica (25 kg)', '1/4 m³ de Arena (aprox. 7 bolsas)', '2 Varillas de Hierro (6 mm)'], ctaText: 'Consultar Valor por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO PARRILLA COMPLETA* (efectivo / transferencia) y coordinar entrega.' },
-      { id: 'pintura', category: 'fin-de-ano', categoryLabel: 'Fin de Año y Terminaciones', badge: 'PREVENTA ACTIVA · PRECIO LANZAMIENTO', badgeColor: 'bg-emerald-600 text-white', icon: 'fa-paint-roller', title: 'KIT PINTURA EXPRESS', subtitle: 'Renová tu casa antes de fin de año', items: ['1 Látex interior/exterior blanco (10 L)', '1 Fijador sellador acrílico (4 L)', '2 Rodillos (lana 22 cm - antigota 17 cm)', '2 Lijas'], ctaText: 'Reservar por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar el precio de lanzamiento y reservar el *KIT PINTURA EXPRESS*.' },
-      { id: 'revoque', category: 'fin-de-ano', categoryLabel: 'Fin de Año y Terminaciones', badge: 'ENTREGA PROGRAMADA', badgeColor: 'bg-neutral-800 text-zeta-orange border border-zeta-orange/40', icon: 'fa-trowel', title: 'COMBO REVOQUE LISTO', subtitle: 'Emprolijá tus paredes y recibí en puerta', items: ['Cemento Loma Negra (25 kg)', 'Cal Hidráulica (25 kg)', 'Arena fina / mediana fraccionada o a granel', 'Hidrófugo aislante calculado según m²'], ctaText: 'Consultar Valor por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar precio y disponibilidad del *COMBO REVOQUE LISTO*.' },
-      { id: 'pared', category: 'obra-gruesa', categoryLabel: 'Obra Gruesa', badge: 'IDEAL OBRA / ACOPIO', badgeColor: 'bg-zeta-orange text-white', icon: 'fa-border-all', title: 'SÚPER COMBO PARED', subtitle: 'Todo lo necesario para levantar mampostería', items: ['1 Palet de Ladrillos Huecos del 12 (144 un.)', '6 Bolsas de Cal Hidráulica (25 kg)', '4 Bolsas de Cemento LOMA NEGRA (25 kg)', '1 m³ de Arena'], ctaText: 'Consultar Valor por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar el valor actualizado del *SÚPER COMBO PARED* (contado o Plan de Acopio).' },
-      { id: 'superestructura', category: 'obra-gruesa', categoryLabel: 'Obra Gruesa', badge: 'OBRA PESADA · APTO ACOPIO', badgeColor: 'bg-zeta-orange text-white', icon: 'fa-building-columns', title: 'COMBO SUPERESTRUCTURA', subtitle: 'Hierros y hormigón para bases, columnas y vigas', items: ['Varillas de Hierro torsionado (según cálculo)', 'Cemento LOMA NEGRA (25 kg)', 'Piedra partida y Arena', 'Alambre de atar y estribos'], ctaText: 'Consultar Valor por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO SUPERESTRUCTURA* (contado o Plan de Acopio).' },
-      { id: 'pieza4x4', category: 'obra-gruesa', categoryLabel: 'Obra Gruesa', badge: 'MAMPOSTERÍA Y LOSA', badgeColor: 'bg-neutral-800 text-zeta-orange border border-zeta-orange/40', icon: 'fa-house-chimney', title: 'COMBO PIEZA 4x4', subtitle: 'Paquete integral para ampliar tu habitación', items: ['Ladrillos huecos para cerramiento 4x4 m', 'Cemento LOMA NEGRA y Cal Hidráulica', 'Arena y Piedra partida', 'Materiales estructurales para losa'], ctaText: 'Consultar Valor por WhatsApp', waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO PIEZA 4x4 (mampostería y losa)*.' }
+      {
+        id: 'parrilla',
+        category: 'fin-de-ano',
+        categoryLabel: 'Fin de Año y Terminaciones',
+        badge: 'ENTREGA VIERNES O SÁBADOS',
+        badgeColor: 'bg-zeta-orange text-white',
+        icon: 'fa-fire-burner',
+        title: 'COMBO PARRILLA COMPLETA',
+        subtitle: 'Llegá con el asador listo para las fiestas',
+        items: [
+          '280 Ladrillos comunes',
+          '3 Bolsas de Cemento Loma Negra (25 kg)',
+          '2 Bolsas de Cal Hidráulica (25 kg)',
+          '1/4 m³ de Arena (aprox. 7 bolsas)',
+          '2 Varillas de Hierro (6 mm)'
+        ],
+        ctaText: 'Consultar Valor por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO PARRILLA COMPLETA* (efectivo / transferencia) y coordinar entrega.'
+      },
+      {
+        id: 'pintura',
+        category: 'fin-de-ano',
+        categoryLabel: 'Fin de Año y Terminaciones',
+        badge: 'PREVENTA ACTIVA · PRECIO LANZAMIENTO',
+        badgeColor: 'bg-emerald-600 text-white',
+        icon: 'fa-paint-roller',
+        title: 'KIT PINTURA EXPRESS',
+        subtitle: 'Renová tu casa antes de fin de año',
+        items: [
+          '1 Látex interior/exterior blanco (10 L)',
+          '1 Fijador sellador acrílico (4 L)',
+          '2 Rodillos (lana 22 cm - antigota 17 cm)',
+          '2 Lijas'
+        ],
+        ctaText: 'Reservar por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar el precio de lanzamiento y reservar el *KIT PINTURA EXPRESS*.'
+      },
+      {
+        id: 'revoque',
+        category: 'fin-de-ano',
+        categoryLabel: 'Fin de Año y Terminaciones',
+        badge: 'ENTREGA PROGRAMADA',
+        badgeColor: 'bg-neutral-800 text-zeta-orange border border-zeta-orange/40',
+        icon: 'fa-trowel',
+        title: 'COMBO REVOQUE LISTO',
+        subtitle: 'Emprolijá tus paredes y recibí en puerta',
+        items: [
+          'Cemento Loma Negra (25 kg)',
+          'Cal Hidráulica (25 kg)',
+          'Arena fina / mediana fraccionada o a granel',
+          'Hidrófugo aislante calculado según m²'
+        ],
+        ctaText: 'Consultar Valor por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar precio y disponibilidad del *COMBO REVOQUE LISTO*.'
+      },
+      {
+        id: 'pared',
+        category: 'obra-gruesa',
+        categoryLabel: 'Obra Gruesa',
+        badge: 'IDEAL OBRA / ACOPIO',
+        badgeColor: 'bg-zeta-orange text-white',
+        icon: 'fa-border-all',
+        title: 'SÚPER COMBO PARED',
+        subtitle: 'Todo lo necesario para levantar mampostería',
+        items: [
+          '1 Palet de Ladrillos Huecos del 12 (144 un.)',
+          '6 Bolsas de Cal Hidráulica (25 kg)',
+          '4 Bolsas de Cemento LOMA NEGRA (25 kg)',
+          '1 m³ de Arena'
+        ],
+        ctaText: 'Consultar Valor por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar el valor actualizado del *SÚPER COMBO PARED* (contado o Plan de Acopio).'
+      },
+      {
+        id: 'superestructura',
+        category: 'obra-gruesa',
+        categoryLabel: 'Obra Gruesa',
+        badge: 'OBRA PESADA · APTO ACOPIO',
+        badgeColor: 'bg-zeta-orange text-white',
+        icon: 'fa-building-columns',
+        title: 'COMBO SUPERESTRUCTURA',
+        subtitle: 'Hierros y hormigón para bases, columnas y vigas',
+        items: [
+          'Varillas de Hierro torsionado (según cálculo)',
+          'Cemento LOMA NEGRA (25 kg)',
+          'Piedra partida y Arena',
+          'Alambre de atar y estribos'
+        ],
+        ctaText: 'Consultar Valor por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO SUPERESTRUCTURA* (contado o Plan de Acopio).'
+      },
+      {
+        id: 'pieza4x4',
+        category: 'obra-gruesa',
+        categoryLabel: 'Obra Gruesa',
+        badge: 'MAMPOSTERÍA Y LOSA',
+        badgeColor: 'bg-neutral-800 text-zeta-orange border border-zeta-orange/40',
+        icon: 'fa-house-chimney',
+        title: 'COMBO PIEZA 4x4',
+        subtitle: 'Paquete integral para ampliar tu habitación',
+        items: [
+          'Ladrillos huecos para cerramiento 4x4 m',
+          'Cemento LOMA NEGRA y Cal Hidráulica',
+          'Arena y Piedra partida',
+          'Materiales estructurales para losa'
+        ],
+        ctaText: 'Consultar Valor por WhatsApp',
+        waMessage: 'Hola Corralón Zeta, quiero consultar el valor del *COMBO PIEZA 4x4 (mampostería y losa)*.'
+      }
     ];
 
     const FP_CATALOG = [
@@ -773,8 +971,7 @@
       { id: 'fp_hojas_cutter', category: 'ferreteria', tag: 'Nuevo ingreso', name: 'Repuesto Hojas Cutter 18 mm (x10)', spec: 'Filo recambiable · Ingreso ferretería', unit: 'caja', icon: 'fa-scissors', badge_extra: 'Nuevo ingreso' },
       { id: 'fp_precintos_200', category: 'ferreteria', tag: 'Nuevo ingreso', name: 'Precintos Nylon 200 mm (x100)', spec: 'Atado cables/obra · Ingreso ferretería', unit: 'bolsa', icon: 'fa-link', badge_extra: 'Nuevo ingreso' },
       { id: 'fp_grasa_grafitada', category: 'ferreteria', tag: 'Nuevo ingreso', name: 'Grasa Grafitada 500 g', spec: 'Lubricación pesada · Ingreso ferretería', unit: 'un.', icon: 'fa-oil-can', badge_extra: 'Nuevo ingreso' },
-      { id: 'fp_wd_spray', category: 'ferreteria', tag: 'Nuevo ingreso', name: 'Aflojatodo Multipropósito 400 ml', spec: 'Desbloqueo y limpieza · Ingreso ferretería', unit: 'un.', icon: 'fa-spray-can', badge_extra: 'Nuevo ingreso' },
-      { id: 'fp_fer_712_rev', category: 'ferreteria', tag: 'Revisar código', name: 'Herraje / Accesorio Ref. FER-712', spec: 'Código duplicado en planilla · Verificar con mostrador', unit: 'un.', icon: 'fa-triangle-exclamation', badge_extra: 'Revisar código', code_warning: true }
+      { id: 'fp_wd_spray', category: 'ferreteria', tag: 'Nuevo ingreso', name: 'Aflojatodo Multipropósito 400 ml', spec: 'Desbloqueo y limpieza · Ingreso ferretería', unit: 'un.', icon: 'fa-spray-can', badge_extra: 'Nuevo ingreso' }
     ];
 
     const fpQuantities = {};
@@ -803,7 +1000,7 @@
           <div class="border ${cardBorder} hover:border-zeta-orange/60 rounded-2xl p-4 flex flex-col justify-between transition-all">
             <div>
               <div class="flex items-center justify-between gap-2 mb-3">
-                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${item.code_warning ? 'bg-amber-500/20 text-amber-300 border border-amber-400/50' : item.badge_extra === 'Moneda Zeta' ? 'bg-zeta-orange text-white' : badgeStyle}">
+                <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-md ${item.badge_extra === 'Moneda Zeta' ? 'bg-zeta-orange text-white' : badgeStyle}">
                   ${item.badge_extra ? item.badge_extra : (isPlomeria ? 'Plomería' : 'Ferretería') + ' · ' + item.tag}
                 </span>
                 <i class="fa-solid ${item.icon} text-neutral-500 text-sm"></i>
